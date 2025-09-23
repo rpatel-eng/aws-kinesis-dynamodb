@@ -1,0 +1,12 @@
+Architecture Overview
+---------------------
+- IoT devices (real or simulated) push telemetry to Amazon Kinesis Data Streams.
+- AWS Lambda is triggered by Kinesis to decode and process each record.
+- Lambda performs a lightweight anomaly detection rule and writes processed records into DynamoDB.
+- CloudWatch collects Lambda logs and Kinesis metrics for monitoring and alerting.
+
+DynamoDB Schema:
+- Table: IoTSensorData
+- PK: iotName (S)
+- SK: timestamp (N)
+- Attributes: iotValue (N), anomalyFlag (BOOL)

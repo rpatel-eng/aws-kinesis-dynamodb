@@ -1,0 +1,1 @@
+Place architecture diagram images here if you want them rendered in the README (optional).

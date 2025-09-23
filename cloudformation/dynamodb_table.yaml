@@ -1,0 +1,16 @@
+Resources:
+  IoTSensorDataTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      TableName: IoTSensorData
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - AttributeName: iotName
+          AttributeType: S
+        - AttributeName: timestamp
+          AttributeType: N
+      KeySchema:
+        - AttributeName: iotName
+          KeyType: HASH
+        - AttributeName: timestamp
+          KeyType: RANGE
