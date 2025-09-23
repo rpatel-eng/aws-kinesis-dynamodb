@@ -44,7 +44,11 @@ aws-kinesis-dynamodb-project-full/
 └── .gitignore
 ```
 
-## Architecture (text)
+## Architecture Overview
+
+![AWS WordPress Architecture](images/aws_iot_streaming_architecture.png)
+
+### Diagram (Text Representation)
 ```text
                           +----------------------+
                           |   IoT Devices /      |
